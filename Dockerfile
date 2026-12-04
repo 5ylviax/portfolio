@@ -16,4 +16,4 @@ USER appuser
 
 EXPOSE 8000
 
-CMD ["gunicorn", "--workers", "2", "--bind", "0.0.0.0:8000", "main:app"]
+CMD ["gunicorn", "--workers", "2", "--bind", "0.0.0.0:8000", "--chdir", "src", "main:app"]

@@ -2,7 +2,7 @@ from flask import Flask, render_template, send_from_directory
 import json
 from pathlib import Path
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 
 with open(BASE_DIR / "data" / "projects.json", encoding="utf-8") as file:
     PROJECTS = json.load(file)
@@ -10,9 +10,13 @@ with open(BASE_DIR / "data" / "projects.json", encoding="utf-8") as file:
 with open(BASE_DIR / "data" / "gallery.json", encoding="utf-8") as file:
     GALLERY = json.load(file)
     
-app = Flask(__name__)
+app = Flask(
+    __name__,
+    template_folder=BASE_DIR / "templates",
+    static_folder=BASE_DIR / "static",
+)
 
-# flask --app main run --debug
+# Run from the project root: flask --app src/main run --debug
 
 # SEO
 @app.route("/sitemap.xml")

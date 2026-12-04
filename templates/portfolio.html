@@ -11,7 +11,7 @@
             <div class="image-box">
                 {% if project.image %}
                     <img class="portfolio-image"
-                         src="{{ url_for('static', filename='/image/' ~ project.image) }}"
+                         src="{{ url_for('static', filename='image/' ~ project.image) }}"
                          alt="Screenshot of {{ project.title }}">
                 {% else %}
                     <div class="portfolio-image placeholder" aria-hidden="true">
