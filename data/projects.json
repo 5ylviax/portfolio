@@ -2,7 +2,7 @@
     {
         "title": "Jacob Grub's",
         "technologies": ["GO", "SQLite", "HTML", "CSS"],
-        "image": "jacobgrubs.png",
+        "image": "jacobgrubs.jpg",
         "url": "https://jacobsgrub.duckdns.org/",
         "github_url": "https://github.com/m0jik/recipe_website"
     },
@@ -10,7 +10,7 @@
     {
         "title": "Framewatch",
         "technologies": ["C++", "Qt"],
-        "image": "FrameWatch-desktop-application.png",
+        "image": "FrameWatch-desktop-application.jpg",
         "github_url": "https://github.com/5ylviax/framewatch",
         "download_url": "https://github.com/5ylviax/framewatch/releases/download/framewatchv1/Framewatch.zip",
         "download_os": "Windows"
@@ -19,7 +19,7 @@
     {
         "title": "Landing Page",
         "technologies": ["Python", "Flask", "HTML", "CSS"],
-        "image": "landing-page.png",
+        "image": "landing-page.jpg",
         "url": "https://www.silviasaavedra.dev/",
         "github_url": "https://github.com/5ylviax/landing-page"
     },
