@@ -9,7 +9,7 @@ from PIL import Image
 BASE_DIR = Path(__file__).resolve().parent.parent
 IMAGE_DIR = BASE_DIR / "static" / "image"
 
-MAX_SIZE = (1920, 1080)
+MAX_SIZE = (1280,720)
 QUALITY = 82  
 
 
