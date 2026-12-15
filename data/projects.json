@@ -12,7 +12,7 @@
         "technologies": ["C++", "Qt"],
         "image": "FrameWatch-desktop-application.jpg",
         "github_url": "https://github.com/5ylviax/framewatch",
-        "download_url": "https://github.com/5ylviax/framewatch/releases/download/framewatchv1/Framewatch.zip",
+        "download_url": "https://github.com/5ylviax/framewatch/releases/download/v0.1.0/Framewatch-0.1.0-win64.zip",
         "download_os": "Windows"
     },
 
